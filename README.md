@@ -10,8 +10,10 @@ Flutter frontend (iOS, Android, macOS) for the Sales Orders Spring Boot API. Bui
 
 ## Requirements
 
-- Flutter 3.27+ / Dart 3.6+ (built and verified with Flutter 3.50 / Dart 3.14)
-- Sales Orders API running on `http://localhost:8080` (`docker compose up --build`)
+- Flutter 3.50+ / Dart 3.14+ (`environment: sdk: ^3.14.0`, verified with Flutter 3.50.3)
+- Sales Orders API running on `http://localhost:8080`. Start it from the API repository with `docker compose up --build`. With `COMPOSE_FILE=docker-compose.fullstack.yml` in its `.env`, the Angular web app also runs on `http://localhost:4321`, but this app does not use it.
+- Android Studio or the Android SDK command-line tools, only for Android. Run `flutter doctor` to check the setup.
+- CocoaPods, only for iOS and macOS (`brew install cocoapods`).
 
 ## Run Locally
 
@@ -67,4 +69,4 @@ lib/
 ## Ecosystem Repositories
 
 - **Backend API (Spring Boot):** https://github.com/GVSH3R/sales-orders-api
-- **Web Client (Angular 22):** https://github.com/GVSH3R/sales-orders-web
+- **Web Client (Angular):** https://github.com/GVSH3R/sales-orders-web
